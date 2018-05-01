@@ -31,3 +31,16 @@ Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
 // Based on the fact that the patcher is run by the game itself!
 Path.GetDirectoryName(Process.GetCurrentProcess().MainModule.FileName);
 ```
+
+## Have Hook/Managed in the same folder as the patcher
+
+This will make the patcher much more portable.
+
+## Follow the common patcher layout
+
+The common suggested patcher layout is as follows:
+
+* `bin` folder: put all external libraries (e.g. `ExIni.dll`, `Cecil.Inject.dll`) in here
+* `patches` folder: put all patches and hooks in here
+* Additional folders that are required by your plug-in
+* `README.md`: Always add a README that describes your plug-in and provides a basic installation and usage guide. Markdown syntax is preferred, but not obligatory.

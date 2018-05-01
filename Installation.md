@@ -6,7 +6,7 @@ To use UnityPrePatcher, you will need
 
 > ⚠️ 
 > UnityPrePatcher does not come with any patchers preinstalled!
-> To install plug-ins check out the [plug-in installation guide]()
+> To install plug-ins check out the [plug-in installation guide](./Installing-patchers)
 
 ## Download the tool
 
@@ -20,7 +20,7 @@ Alternatively, you can [build the tool]() directly from the source code.
 
 To install the tool, do the following:
 
-0. **IF YOU ARE MIGRATING FROM SYBARIS**: follow the [migration guide]().
+0. **IF YOU ARE MIGRATING FROM SYBARIS**: follow the [migration guide](./Migrating-from-Sybaris).
 1. Put `opengl32.dll` into the game's root directory (where the game's executable is).
 2. Place `UnityPrePatcher` along with its contents into the game's root directory.
 

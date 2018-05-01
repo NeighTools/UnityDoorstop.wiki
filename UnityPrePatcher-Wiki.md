@@ -1,0 +1,28 @@
+> **Update 1.5.2018**: The wiki is being currently written, please be patient!
+>
+> Thank you!
+
+Welcome to the UnityPrePatcher wiki!
+
+Here you can find information about UnityPrePatcher.
+
+## About UnityPrePatcher
+
+UnityPrePatcher is an assembly patcher loader for Unity games. It is a spiritual successor to a similar (but closed-source) tool called Sybaris. That said, UPP tries to preserve maximum compatibility with Sybaris while adding more convenient features for both users and developers.
+
+UnityPrePatcher is mainly being developed to match the needs of [BepInEx](https://github.com/bbepis/BepInEx) -- a universal Unity plug-in framework.
+
+## Getting started
+
+### Users
+
+If you are a user, you can start by reading the following:
+
+* [How to install the tool]()
+* [How to install patchers]()
+* [Migrating from Sybaris]()
+
+### Developers
+
+* [Writing patchers (basic guide)]()
+* [Good practices for patcher writing]()

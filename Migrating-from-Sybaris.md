@@ -21,7 +21,7 @@ If you are using Sybaris, most likely you're doing that for C(O)M3D2. This guide
     * `ExIni.dll`
 6. Move the **contents** of `Sybaris\Plugins\UnityInjector` to `UnityPrePatcher\patches\UnityInjector`
 
-## Sybaris 2.x
+## Migration from Sybaris 2.x
 
 > ⚠️ Some plug-ins have hardcoded Sybaris paths, which breaks the plug-ins when migrating.
 >

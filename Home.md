@@ -1,7 +1,3 @@
-> **Update 1.5.2018**: The wiki is currently being written, please be patient!
->
-> Thank you!
-
 Welcome to the UnityPrePatcher wiki!
 
 Here you can find information about UnityPrePatcher.
@@ -25,4 +21,4 @@ If you are a user, you can start by reading the following:
 ### Developers
 
 * [Writing patchers (basic guide)]()
-* [Good practices for patcher writing]()
+* [Good practices for patcher writing](./Programming-practices)

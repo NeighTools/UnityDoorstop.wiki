@@ -1,15 +1,15 @@
-## Users
+### Users
 
 * [**Installation**]()
 * [**Installing patchers**]()
 * [**Sybaris migration guide**]()
 
-## Developers
+### Developers
 
 * [**Creating a patcher**]()
 * [**Good practices**]()
 
-## Advanced
+### Advanced
 
 * [**Configuration**]()
 * [**Contributing**]()

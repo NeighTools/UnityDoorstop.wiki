@@ -18,7 +18,7 @@ While you can use this tool as-is, UnityPrePatcher is mainly being developed to 
 
 If you are a user, you can start by reading the following:
 
-* [How to install the tool]()
+* [Installation guide]()
 * [How to install patchers]()
 * [Migrating from Sybaris]()
 

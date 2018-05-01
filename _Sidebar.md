@@ -1,7 +1,7 @@
 ### Users
 
 * [**Installation**](./Installation)
-* [**Installing patchers**]()
+* [**Installing patchers**](./Installing-patchers)
 * [**Sybaris migration guide**]()
 
 ### Developers

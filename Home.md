@@ -20,7 +20,7 @@ If you are a user, you can start by reading the following:
 
 * [Installation guide](./Installation)
 * [How to install patchers](./Installing-patchers)
-* [Migrating from Sybaris]()
+* [Migrating from Sybaris](./Migrating-from-Sybaris)
 
 ### Developers
 

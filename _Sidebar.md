@@ -11,5 +11,6 @@
 
 ### Advanced
 
+* [**Building from source**]()
 * [**Configuration**]()
 * [**Contributing**]()

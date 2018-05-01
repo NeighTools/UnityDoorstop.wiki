@@ -7,7 +7,7 @@
 ### Developers
 
 * [**Creating a patcher**](./Writing-patchers)
-* [**Good practices**]()
+* [**Good practices**](./Programming-practices)
 
 ### Advanced
 

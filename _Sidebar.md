@@ -11,6 +11,6 @@
 
 ### Advanced
 
+* [**Configuration files**]()
 * [**Building from source**]()
-* [**Configuration**]()
 * [**Contributing**]()

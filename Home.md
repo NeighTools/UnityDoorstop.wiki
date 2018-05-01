@@ -10,7 +10,7 @@ Here you can find information about UnityPrePatcher.
 
 UnityPrePatcher is an assembly patcher loader for Unity games. It is a spiritual successor to a similar (but closed-source) tool called Sybaris. That said, UPP tries to preserve maximum compatibility with Sybaris while adding more convenient features for both users and developers.
 
-UnityPrePatcher is mainly being developed to match the needs of [BepInEx](https://github.com/bbepis/BepInEx) -- a universal Unity plug-in framework.
+While you can use this tool as-is, UnityPrePatcher is mainly being developed to match the needs of [BepInEx](https://github.com/bbepis/BepInEx) -- a universal Unity plug-in framework.
 
 ## Getting started
 

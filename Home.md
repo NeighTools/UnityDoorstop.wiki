@@ -1,4 +1,4 @@
-> **Update 1.5.2018**: The wiki is being currently written, please be patient!
+> **Update 1.5.2018**: The wiki is currently being written, please be patient!
 >
 > Thank you!
 

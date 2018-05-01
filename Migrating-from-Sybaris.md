@@ -37,3 +37,7 @@ If you are using Sybaris, most likely you're doing that for C(O)M3D2. This guide
     * `Mono.Cecil.Rocks.dll`
 5. Move the following DLLs from `UnityPrePatcher\patches` to `UnityPrePatcher\bin`:
     * `ExIni.dll`
+
+### Special notes on some plug-ins and patchers
+
+Currently none. Please inform if some plug-in needs some special treatment to start working.

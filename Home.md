@@ -20,5 +20,5 @@ If you are a user, you can start by reading the following:
 
 ### Developers
 
-* [Writing patchers (basic guide)]()
+* [Writing patchers (basic guide)](./Writing-patchers)
 * [Good practices for patcher writing](./Programming-practices)

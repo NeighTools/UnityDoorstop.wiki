@@ -40,6 +40,8 @@ In the end, your game folder should look something as follows:
     |- PatchLoaderConfig.json
 ```
 
+If you don't have the `_Data` folder nor the game exe, most likely you're installing in the wrong folder!
+
 And you're done 👏. 
 
 ## Next steps

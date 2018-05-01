@@ -2,7 +2,7 @@
 
 * [**Installation**](./Installation)
 * [**Installing patchers**](./Installing-patchers)
-* [**Sybaris migration guide**]()
+* [**Sybaris migration guide**](./Migrating-from-Sybaris)
 
 ### Developers
 

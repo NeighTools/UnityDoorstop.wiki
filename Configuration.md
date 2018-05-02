@@ -1,4 +1,4 @@
-UPP provides two configuration file: `upp_config.ini` that is used by `opengl32.dll` and `PatchLoaderConfig.json` that is used by the patcher loader.
+UPP provides two configuration files: `upp_config.ini` that is used by `opengl32.dll` and `PatchLoaderConfig.json` that is used by the patcher loader.
 
 ## Initializing configuration files
 

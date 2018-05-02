@@ -10,16 +10,17 @@ If you are using Sybaris, most likely you're doing that for C(O)M3D2. This guide
 
 1. **Back up** these: `opengl32.dll`, `Sybaris` (DLLs are enough)
 2. Install UPP as per the [installation guide](./Installation). *Overwrite any files when asked*
-3. Move the **contents** of `Sybaris\Loader` to `UnityPrePatcher\patches`
-4. Remove the following DLLs from `UnityPrePatcher\patches`:
+3. **Remove `opengl32.dll`**. This is because UPP uses a much smaller `winhttp.dll` instead.
+4. Move the **contents** of `Sybaris\Loader` to `UnityPrePatcher\patches`
+5. Remove the following DLLs from `UnityPrePatcher\patches`:
     * `Sybaris.Loader.dll`
     * `Mono.Cecil.dll`
     * `Mono.Cecil.Inject.dll`
     * `Mono.Cecil.Rocks.dll`
     * `Sybaris.ModLoader.Patcher.dll`
-5. Move the following DLLs from `UnityPrePatcher\patches` to `UnityPrePatcher\bin`:
+6. Move the following DLLs from `UnityPrePatcher\patches` to `UnityPrePatcher\bin`:
     * `ExIni.dll`
-6. Move the **contents** of `Sybaris\Plugins\UnityInjector` to `UnityPrePatcher\patches\UnityInjector`
+7. Move the **contents** of `Sybaris\Plugins\UnityInjector` to `UnityPrePatcher\patches\UnityInjector`
 
 ## Migration from Sybaris 2.x
 
@@ -29,13 +30,14 @@ If you are using Sybaris, most likely you're doing that for C(O)M3D2. This guide
 
 1. **Back up** these: `opengl32.dll`, `Sybaris` (DLLs are enough)
 2. Install UPP as per the [installation guide](./Installation). *Overwrite any files when asked*
-3. Move the **contents** of `Sybaris` to `UnityPrePatcher\patches`
-4. Remove the following DLLs from `UnityPrePatcher\patches`:
+3. **Remove `opengl32.dll`**. This is because UPP uses a much smaller `winhttp.dll` instead.
+4. Move the **contents** of `Sybaris` to `UnityPrePatcher\patches`
+5. Remove the following DLLs from `UnityPrePatcher\patches`:
     * `Sybaris.Loader.dll`
     * `Mono.Cecil.dll`
     * `Mono.Cecil.Inject.dll`
     * `Mono.Cecil.Rocks.dll`
-5. Move the following DLLs from `UnityPrePatcher\patches` to `UnityPrePatcher\bin`:
+6. Move the following DLLs from `UnityPrePatcher\patches` to `UnityPrePatcher\bin`:
     * `ExIni.dll`
 
 ### Special notes on some plug-ins and patchers

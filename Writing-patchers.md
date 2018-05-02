@@ -12,7 +12,11 @@ To write a patcher, you will need the following tools:
 * Mono.Cecil 0.10 (comes packaged with UPP inside `UnityPrePatcher\bin`)
     * Add as a reference to the project
 
-## Patcher structure
+## Sybaris patchers
+
+This is the "original" way to write patchers that is compatible with Sybaris
+
+### Patcher structure
 
 A *patcher DLL* is a .NET 3.5 assembly that contains one or more *patchers*.
 
@@ -22,7 +26,7 @@ UPP considers a *patcher* as any type (i.e. class) that has the following two me
 * `static void Patch(AssemblyDefinition)` -- A method that is called once for each requested assembly. The parameter is the assembly's contents.
     * The method might not get the assemblies in the exact same order as specified in `TargetAssemblyNames`! Make sure to check which `AssemblyDefinition` is being provided!
 
-## Example patcher
+### Example patcher
 
 ```csharp
 using System;

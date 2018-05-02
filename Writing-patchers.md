@@ -37,9 +37,9 @@ using Mono.Cecil;
 using Mono.Cecil.Cil;
 using MethodAttributes = Mono.Cecil.MethodAttributes;
 
-namespace BepInEx.UPP.Patcher
+namespace ExamplePatcher
 {
-    public static class BepInExPatcher
+    public static class Patcher
     {
         /// <summary>
         ///     A list of assemblies to be patched.

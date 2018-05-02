@@ -8,7 +8,7 @@ UPP (and Sybaris) work by patching assemblies *before they are loaded* into memo
 
 Thus, 
 
-* **Do not reference any assemblies you will want to patch**. You can use strings and Cecil to traverse through the assembly's content easily.
+* **Do not reference any assemblies you will want to patch**. If you do that, the assembly will be loaded into memory and become unpatchable! Instead, use the `AssemblyDefinition` of the assembly provided to the patcher by UPP.
 * **Keep references to other assemblies to a minimum.** Remove all unused references before building your patcher. Ideally you will only have a reference to `Mono.Cecil`, `mscorlib` and some helper DLLs that are not meant for patching.
 
 ## Do not rely on UPP's or Sybaris' path structure

@@ -4,7 +4,7 @@ UPP provides two configuration files: `upp_config.ini` that is used by `opengl32
 
 To initialize configuration files, run the game once. The default configuration files will appear as follows:
 
-* `upp_config.ini` will appear in the game's root directory (right next to `opengl32.dll`)
+* `upp_config.ini` will appear in the game's root directory (right next to `winhttp.dll`)
 * `PatchLoaderConfig.json` will appear in `UnityPrePatcher`
 
 ## Options for `upp_config.ini`

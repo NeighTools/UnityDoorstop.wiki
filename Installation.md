@@ -21,7 +21,7 @@ Alternatively, you can [build the tool]() directly from the source code.
 To install the tool, do the following:
 
 0. **IF YOU ARE MIGRATING FROM SYBARIS**: follow the [migration guide](./Migrating-from-Sybaris).
-1. Put `opengl32.dll` into the game's root directory (where the game's executable is).
+1. Put `winhttp.dll` into the game's root directory (where the game's executable is).
 2. Place `UnityPrePatcher` along with its contents into the game's root directory.
 
 In the end, your game folder should look something as follows:
@@ -31,7 +31,7 @@ In the end, your game folder should look something as follows:
 |- (Game-related folders)
 |- <GameName>_Data
 |- <GameName>.exe
-|- opengl32.dll
+|- winhttp.dll
 |- UnityPrePatcher
     |
     |- bin

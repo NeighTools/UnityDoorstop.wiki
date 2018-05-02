@@ -43,3 +43,21 @@ If you are using Sybaris, most likely you're doing that for C(O)M3D2. This guide
 Please inform if some plug-in needs some special treatment to start working.
 
 * **UnityInjector**: A new patcher is in the works. Currently works by having `UnityInjector.dll` and `UnityInjector` folder inside `UnityPrePatcher\patches`.
+
+### Installing Sybaris plug-ins to UPP
+
+Most of Sybaris plug-ins have the following structure:
+
+```
+- <Plug-in archive>
+|
+|- Loader
+|- UnityInjector
+```
+
+These plug-ins can be installed as follows:
+
+1. Put the contents of `Loader` to `UnityPrePatcher\patches`
+2. Put the contents of `UnityInjector` to `UnityPrePatcher\patches\UnityInjector` **if** you are using the original UnityInjector plug-in (not the BepInEx version of it).
+
+Alternatively, put all `.Patcher.dll` and other DLLs to `UnityPrePatcher\patches` and all `.Plugin.dll` to `UnityPrePatcher\patches\UnityInjector`.

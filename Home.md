@@ -1,12 +1,12 @@
-Welcome to the UnityPrePatcher wiki!
+Welcome to the Doorstop wiki!
 
-Here you can find information about UnityPrePatcher.
+Here you can find information about Unity Doorstop.
 
 ## About UnityPrePatcher
 
-UnityPrePatcher is an assembly patcher loader for Unity games. It is a spiritual successor to a similar (but closed-source) tool called Sybaris. That said, UPP tries to preserve maximum compatibility with Sybaris while adding more convenient features for both users and developers.
+Unity Doorstop (just *Doorstop* from now on) is a tool to sideload managed assemblies into Unity games. Doorstop sideloads assemblies right before Unity loads its own managed assemblies, which *gives the developer total control of how and when to load Unity assemblies*.
 
-While you can use this tool as-is, UnityPrePatcher is mainly being developed to match the needs of [BepInEx](https://github.com/bbepis/BepInEx) -- a universal Unity plug-in framework.
+By itself, Doorstop is of little use to the end-users. Instead, Doorstop is used in conjunction with *loaders* that in turn do all the interesting job. Thus the aim of this tool is just to work as a *doorstop* for Unity to open early access to the managed Mono runtime.
 
 ## Getting started
 
@@ -15,10 +15,7 @@ While you can use this tool as-is, UnityPrePatcher is mainly being developed to 
 If you are a user, you can start by reading the following:
 
 * [Installation guide](./Installation)
-* [How to install patchers](./Installing-patchers)
-* [Migrating from Sybaris](./Migrating-from-Sybaris)
 
 ### Developers
 
-* [Writing patchers (basic guide)](./Writing-patchers)
-* [Good practices for patcher writing](./Programming-practices)
+* [Creating a loader](./Writing-loaders)

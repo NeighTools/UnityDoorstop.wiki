@@ -2,7 +2,7 @@ Welcome to the Doorstop wiki!
 
 Here you can find information about Unity Doorstop.
 
-## About UnityPrePatcher
+## About Unity Doorstop
 
 Unity Doorstop (just *Doorstop* from now on) is a tool to sideload managed assemblies into Unity games. Doorstop sideloads assemblies right before Unity loads its own managed assemblies, which *gives the developer total control of how and when to load Unity assemblies*.
 

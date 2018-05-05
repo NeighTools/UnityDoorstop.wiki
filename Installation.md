@@ -1,51 +1,76 @@
 ## Requirements
 
-To use UnityPrePatcher, you will need
+To use Doorstop, you will need
 
 * A Unity game
 
 > ⚠️ 
-> UnityPrePatcher does not come with any patchers preinstalled!
-> To install plug-ins check out the [plug-in installation guide](./Installing-patchers)
+> Doorstop comes with just a simple **Hello, world!** application to show that Doorstop works.
 
-## Download the tool
+## Installation
 
-You can get the latest distribution from the [releases](https://github.com/NeighTools/UnityPrePatcher/releases).
-Alternatively, you can [build the tool]() directly from the source code.
+1. Put `winhttp.dll` into the game's root directory
+2. In game's root directory, create a file `doorstop_config.ini` with the following contents:
 
-> ⚠️
-> Note that UnityPrePatcher comes in two versions: x86 and x64. Pick the right version depending on the game's executable.
-
-## Installing the tool
-
-To install the tool, do the following:
-
-0. **IF YOU ARE MIGRATING FROM SYBARIS**: follow the [migration guide](./Migrating-from-Sybaris).
-1. Put `winhttp.dll` into the game's root directory (where the game's executable is).
-2. Place `UnityPrePatcher` along with its contents into the game's root directory.
-
-In the end, your game folder should look something as follows:
-```
-<Game Directory>
-|
-|- (Game-related folders)
-|- <GameName>_Data
-|- <GameName>.exe
-|- winhttp.dll
-|- UnityPrePatcher
-    |
-    |- bin
-    |- patches
-    |- logs
-    |- PatchLoaderConfig.json
+```ini
+[UnityDoorstop]
+# Specifies whether assembly executing is enabled
+enabled=true
+# Specifies the path (absolute, or relative to the game's exe) to the DLL/EXE that should be executed by Doorstop
+targetAssembly=Doorstop.dll
 ```
 
-If you don't have the `_Data` folder nor the game exe, most likely you're installing in the wrong folder!
+3. Configure Doorstop to point to your DLL/EXE.
+    * *Alternatively*, extract `Example\Doorstop.dll` into the game's root folder and use the above configuration as-is.
+4. Run the game
+    * If run with the example, a file named `doorstop_is_alive.txt` should appear in the game's root with the success message.
 
-And you're done 👏. 
+## Using Doorstop to execute assemblies
 
-## Next steps
+Doorstop will execute any managed .NET 3.5 assembly with a valid [entry point](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/main-and-command-args/). In nutshell any of the following signatures are considered a valid entry point:
 
-You can launch the game as you normally would, and UnityPrePatcher should work. However, since there are no patchers installed, you will not see any differences in the game.
+```csharp
+public static void Main();
+public static void Main(string[] args);
+public static int Main();
+public static int Main(string[] args);
+```
 
-Next, read how to [install patchers]().
+If Doorstop encounters multiple entry points, the result is undefined (in a way that Doorstop will try to invoke the very first valid entry point it finds).
+
+### Entry point arguments
+
+If the entry point provides `string[]` as parameter, Doorstop will provide the following array:
+
+```csharp
+[0] => Process.GetCurrentProcess().MainModule.FileName
+[1] => "--doorstop-invoke"
+```
+
+thus, the first parameter is the *path to the game's executable*, because the assembly will be run within the game's process. This frees the developer from importing `System.dll` and doing the lookup manually.
+
+The second argument is as a hint for the assembly that it was invoked by Doorstop and that it is running within the Unity Root Domain.
+
+### Assembly references
+
+Doorstop executes the assembly with the *minimal number of assemblies* loaded. At the minimum, only `mscorlib.dll` and only the necessary dependencies will be loaded *as needed* (as per CLR's specification).
+
+Doorstop does not install any additional assembly resolve hooks, which means that by default only assemblies found in `<Game>_Data\Managed` will be resolved automatically. It is thus the developer's job to resolve any external assemblies.
+
+## Example executable class
+
+An example of an executable assembly can be found in the [project source](https://github.com/NeighTools/UnityDoorstop/tree/master/DoorstopTest).
+
+## Configuration file
+
+Doorstop will load the the configuration file named `doorstop_config.ini` from the game's root directory.  
+The structure of the configuration file is as follows:
+
+```ini
+[UnityDoorstop]
+# Specifies whether assembly executing is enabled
+enabled=true
+
+# Specifies the path (absolute, or relative to the game's exe) to the DLL/EXE that should be executed by Doorstop
+targetAssembly=Doorstop.dll
+```

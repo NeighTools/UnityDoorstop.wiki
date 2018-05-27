@@ -77,3 +77,13 @@ enabled=true
 # Specifies the path (absolute, or relative to the game's exe) to the DLL/EXE that should be executed by Doorstop
 targetAssembly=Doorstop.dll
 ```
+
+## Configuration via command-line arguments
+
+Alternatively, Doorstop 2.3+ supports supplying configuration options via command-line arguments.  
+To use the feature, run the game with the following command-line arguments:
+
+* `--doorstop-enabled`: enable or disable Doorstop. Allowed values are `true` and `false`
+* `--doorstop-target`: Target DLL to execute. Allows a path to the DLL.
+
+If both configuration file and command-line arguments are present **command-line arguments take precedence*.*

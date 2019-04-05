@@ -83,7 +83,7 @@ targetAssembly=Doorstop.dll
 Alternatively, Doorstop 2.3+ supports supplying configuration options via command-line arguments.  
 To use the feature, run the game with the following command-line arguments:
 
-* `--doorstop-enabled`: enable or disable Doorstop. Allowed values are `true` and `false`
+* `--doorstop-enable`: enable or disable Doorstop. Allowed values are `true` and `false`
 * `--doorstop-target`: Target DLL to execute. Allows a path to the DLL.
 
 If both configuration file and command-line arguments are present **command-line arguments take precedence*.*

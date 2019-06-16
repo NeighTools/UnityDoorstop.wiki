@@ -54,6 +54,16 @@ thus, the first parameter is the *path to the game's executable*, because the as
 
 The second argument is as a hint for the assembly that it was invoked by Doorstop and that it is running within the Unity Root Domain.
 
+## Environment variables
+
+In addition to command line arguments, Doorstop passes some important paths via environment variables that you can access using `Environment.GetEnvironmentVariable`. Doorstop adds the following variables:
+
+| Variable | Description |
+|----------|------------ |
+| `DOORSTOP_DISABLE` | A helper environment variable that disabled Doorstop execution. Can be set to `TRUE` by the user to disable Doorstop (in addition to other ways to disable it discussed below). |
+| `DOORSTOP_INVOKE_DLL_PATH` | Path to the assembly that was invoked via Doorstop. Contains the same value as in `targetAssembly` configuration option in the config file. |
+| `DOORSTOP_MANAGED_FOLDER_DIR` | Full path to the game's `Managed` folder that contains all the game's managed assemblies |
+
 ### Assembly references
 
 Doorstop executes the assembly with the *minimal number of assemblies* loaded. At the minimum, only `mscorlib.dll` and only the necessary dependencies will be loaded *as needed* (as per CLR's specification).

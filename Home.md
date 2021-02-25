@@ -69,6 +69,7 @@ In addition to command line arguments, Doorstop passes some important paths via 
 | `DOORSTOP_INVOKE_DLL_PATH` | Path to the assembly that was invoked via Doorstop. Contains the same value as in `targetAssembly` configuration option in the config file. |
 | `DOORSTOP_MANAGED_FOLDER_DIR` | Full path to the game's `Managed` folder that contains all the game's managed assemblies |
 | `DOORSTOP_PROCESS_PATH` | Full path to the game's executable. Useful when game doesn't ship with `System.Core` or you if you want to patch it. |
+| `DOORSTOP_DLL_SEARCH_DIRS` | List of paths where mono searches DLLs for before resorting to managed assembly resolvers. Paths are separated with `;` |
 
 ### Assembly references
 
@@ -89,12 +90,31 @@ The structure of the configuration file is as follows:
 [UnityDoorstop]
 # Specifies whether assembly executing is enabled
 enabled=true
-
 # Specifies the path (absolute, or relative to the game's exe) to the DLL/EXE that should be executed by Doorstop
 targetAssembly=Doorstop.dll
-
 # Specifies whether Unity's output log should be redirected to <current folder>\output_log.txt
 redirectOutputLog=false
+# If enabled, DOORSTOP_DISABLE env var value is ignored
+# USE THIS ONLY WHEN ASKED TO OR YOU KNOW WHAT THIS MEANS
+ignoreDisableSwitch=false
+# Overrides default Mono DLL search path
+# Sometimes it is needed to instruct Mono to seek its assemblies from a different path
+# (e.g. mscorlib is stripped in original game)
+# This option causes Mono to seek mscorlib and core libraries from a different folder before Managed
+# Original Managed folder is added as a secondary folder in the search path
+dllSearchPathOverride=
+
+
+# Settings related to bootstrapping a custom Mono runtime
+# Do not use this in managed games!
+# These options are intended running custom mono in IL2CPP games!
+[MonoBackend]
+# Path to main mono.dll runtime library
+runtimeLib=
+# Path to mono config/etc directory
+configDir=
+# Path to core managed assemblies (mscorlib et al.) directory
+corlibDir=
 ```
 
 ## Configuration via command-line arguments
@@ -105,5 +125,6 @@ To use the feature, run the game with the following command-line arguments:
 * `--doorstop-enable`: enable or disable Doorstop. Allowed values are `true` and `false`.
 * `--doorstop-target`: Target DLL to execute. Allows a path to the DLL.
 * `--redirect-output-log`: enable or disable redirecting output_log.txt to the game's root folder. Only for Unity 5+. Allowed values are `true` and `false`.
+* `--doorstop-dll-search-override`: Overrides default Mono DLL search path, see `dllSearchPathOverride` in configuration file for more details.
 
 If both configuration file and command-line arguments are present **command-line arguments take precedence*.*

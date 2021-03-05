@@ -86,6 +86,10 @@ An example of an executable assembly can be found in the [project source](https:
 Doorstop will load the the configuration file named `doorstop_config.ini` from the game's root directory.  
 The structure of the configuration file is as follows:
 
+> **NOTE**
+> The configuration file must use UTF-8 encoding!  
+> Make sure you do not encode the config file as byte order marked (BOM) UTF-8!
+
 ```ini
 [UnityDoorstop]
 # Specifies whether assembly executing is enabled

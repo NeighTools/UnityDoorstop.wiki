@@ -1,3 +1,6 @@
+> **NOTE** This wiki is for Unity Doorstop 3!
+> See [project README](https://github.com/NeighTools/UnityDoorstop#readme) for Doorstop 4 guide! 
+
 Welcome to the Doorstop wiki!
 
 Here you can find information about Unity Doorstop.

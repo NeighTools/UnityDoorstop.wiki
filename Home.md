@@ -34,12 +34,14 @@ redirectOutputLog=false
 4. Run the game
     * If run with the example, a file named `doorstop_is_alive.txt` should appear in the game's root with the success message.
 
-## Using Doorstop as `version.dll` proxy
+## Using Doorstop as `version.dll` or `dxgi.dll` proxy
 
-The official releases allow you to use Doorstop as `version.dll` proxy as well.  
-While `winhttp.dll` has been tested to have better support running on Wine, `version.dll` 
-appears more functional with Unity 3 games. As such, you can choose between `winhttp` and `version` proxies 
-by simply renaming the Doorstop DLL.
+The official releases allow you to use Doorstop as `version.dll` and `dxgi.dll` proxies as well.
+
+While `winhttp.dll` has been tested to have better support running on Wine, `version.dll` appears more functional with Unity 3 games.
+There are some games that use custom builds of Unity that have issues with either `winhttp` or `version` - in those cases `dxgi.dll` can be used as a fallback.
+
+As such, you can choose between `winhttp`, `version` and `dxgi` proxies by simply renaming the Doorstop DLL.
 
 ## Using Doorstop to execute assemblies
 
